@@ -27,6 +27,7 @@ let settings = {
 		{"thumb": "thumbnails/examples/features_sorvilier.png", "label": "Features (Sorvilier)", "url": "features_sorvilier.html"},
 		{"thumb": "thumbnails/examples/features_ca13.png", "label": "Features (CA13)", "url": "features_ca13.html"},
 		{"thumb": "thumbnails/examples/arena4d.png", "label": "Arena4D", "url": "arena4d.html"},
+		{"thumb": "thumbnails/examples/raycasting_comparison.png", "label": "Raycasting Comparison", "url": "raycasting_comparison.html"},
 	],
 	"showcase": [
 		{"thumb": "thumbnails/showcase/chiller.jpg", "label": "Chiller", "url": "chiller.html"},
